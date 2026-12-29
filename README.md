@@ -1,10 +1,45 @@
 # MyAITeam
 
-A collection of specialized Claude Code subagents for Google Cloud Platform development and infrastructure automation.
+A collection of 15 specialized cloud engineering and QA subagents running on both the **Google Antigravity Python SDK** (`google-antigravity`) and **Claude Code**, sharing the same Markdown persona definitions as a single source of truth.
 
 ## Overview
 
-This repository contains custom Claude Code subagents designed to accelerate GCP development workflows. These agents provide expert guidance and automation for cloud architecture, infrastructure as code, and AI agent development.
+This repository contains 11 specialist builders (GCP, AWS, Terraform, SRE, ADK, Python/Node SDKs, Product Owner, Prompt Engineer) and 4 adversarial QA auditors (`gcp-jenny`, `gcp-karen`, `gcp-task-validator`, `gcp-code-quality`).
+
+## Run with Google Antigravity Python SDK (Recommended on GCP / Gemini)
+
+The `agy/` package loads all 15 root `*.md` agent definitions directly into the [Google Antigravity Python SDK](https://github.com/google-antigravity/antigravity-sdk-python), adding:
+
+- **Enforced read-only QA auditors**: Auditors strip `CREATE_FILE` and `EDIT_FILE` from `SubagentCapabilities` and run under a deny-by-default `hooks.policy` rule that blocks mutating shell commands (`terraform apply`, `gcloud ... deploy/delete`, `rm`, shell redirects) while allowing read-only inspection (`gcloud ... list/describe`, `terraform plan`, `kubectl get`, `pytest`).
+- **Orchestrated multi-agent team**: Registers all 14 specialists as static `SubagentConfig` roles under `product-owner` (`max_subagent_depth=2`) with live tool-call hooks.
+- **Parallel 4-auditor CI gate (`@beta.workflows.define`)**: Fans out across `gcp-jenny`, `gcp-task-validator`, `gcp-karen`, and `gcp-code-quality` in parallel via `workflows.parallel` and returns a structured `APPROVED` / `REJECTED` exit code (`0` or `1`).
+- **Native Gemini API or Vertex AI ADC auth**: Works with `GEMINI_API_KEY` or keyless Vertex AI Standard Mode (`--vertex --project YOUR_PROJECT --location us-central1`).
+
+### Quick Start (Antigravity SDK)
+
+```bash
+# Install dependencies (Python 3.10+ and uv)
+uv sync --extra dev
+
+# Verify all 15 agents and read-only auditor policies
+uv run pytest -v
+
+# List all loaded builders and auditors
+uv run myaiteam-agy list
+
+# Run a single specialist with Gemini API key
+export GEMINI_API_KEY="your-api-key"
+uv run myaiteam-agy run gcp-jenny "Audit the Terraform in this repo for drift risks" --workspace /path/to/repo
+
+# Or authenticate with Vertex AI Standard Mode (keyless ADC)
+gcloud auth application-default login
+uv run myaiteam-agy team "Design and review a Cloud Run MCP service" \
+  --workspace /path/to/repo --vertex --project YOUR_PROJECT_ID --location us-central1
+
+# Run all 4 QA auditors in parallel as a structured APPROVED/REJECTED gate
+uv run myaiteam-agy audit "Verify Cloud Run service uses least-privilege IAM and has tests" \
+  --workspace /path/to/repo --vertex --project YOUR_PROJECT_ID
+```
 
 ## Available Agents
 
@@ -181,7 +216,9 @@ Pragmatic GCP code quality reviewer specializing in identifying over-engineered,
 /agent gcp-code-quality
 ```
 
-## Installation
+## Claude Code Installation
+
+> Note: In Claude Code, copy the Markdown agent files to `~/.claude/agents/` (or `.claude/agents/`) and manage them with `/agents` or ask Claude Code to delegate to an agent by name (for example: *"Use the gcp-jenny subagent to audit..."*).
 
 ### Quick Install
 

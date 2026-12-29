@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "myaiteam-agy"
+version = "0.1.0"
+description = "Google Antigravity Python SDK runner and multi-agent QA workflow for MyAITeam"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "google-antigravity>=0.1.24",
+    "pydantic>=2.0",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+myaiteam-agy = "agy.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["agy*"]
