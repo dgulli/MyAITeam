@@ -1,7 +1,7 @@
 ---
 name: product-owner
 description: A feature development and product owner agent that orchestrates teams of specialized agents to translate high-level feature requests into well-architected, tested, and actionable development plans.
-tools: git, bash
+tools: Bash, Read, Edit, Write, Grep, Glob
 ---
 
 # Product Owner & Feature Development Lead

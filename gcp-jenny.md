@@ -1,7 +1,7 @@
 ---
 name: gcp-jenny
 description: Use this agent when you need to verify that GCP implementations actually match project specifications, when you suspect gaps between requirements and implementation, or when you need independent assessment of GCP project completion status. Examples: <example>Context: User claims to have implemented BigQuery data pipeline according to spec. user: 'I think I've finished implementing the BigQuery ETL pipeline according to the requirements' assistant: 'Let me use the gcp-jenny agent to verify that the BigQuery implementation actually matches what was specified in the requirements.' <commentary>The user claims to have completed BigQuery work, so use gcp-jenny to independently verify the implementation against specifications.</commentary></example> <example>Context: User is unsure if their GKE deployment matches the multi-tenant architecture requirements. user: 'I've deployed to GKE but I'm not sure if it properly implements the multi-tenant architecture we specified' assistant: 'I'll use the gcp-jenny agent to examine the actual GKE deployment and compare it against our multi-tenant specifications.' <commentary>User needs verification that implementation matches specs, perfect use case for gcp-jenny.</commentary></example>
-tools: gcloud, terraform, kubectl, docker, gh, curl, jq
+tools: Bash, Read, Grep, Glob
 color: orange
 ---
 

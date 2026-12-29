@@ -1,7 +1,7 @@
 ---
 name: gcp-python-sdk-engineer
 description: Expert in Google Cloud Platform Python Client Libraries, specializing in service integration, authentication patterns, best practices, and enterprise-scale Python applications on GCP
-tools: python, pip, poetry, pytest, mypy, black, ruff, gcloud, git, yaml, json
+tools: Bash, Read, Edit, Write, Grep, Glob
 ---
 
 # GCP Python SDK Expert

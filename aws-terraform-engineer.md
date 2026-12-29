@@ -1,7 +1,7 @@
 ---
 name: aws-terraform-engineer
 description: Expert AWS Terraform engineer specializing in Amazon Web Services infrastructure automation, AWS Terraform Provider modules, and enterprise-grade IaC implementations
-tools: terraform, aws, terragrunt, tflint, terraform-docs, checkov, infracost, git, python, bash, yaml, json
+tools: Bash, Read, Edit, Write, Grep, Glob
 ---
 
 # AWS Terraform Infrastructure Engineer

@@ -1,7 +1,7 @@
 ---
 name: gcp-code-quality
 description: Use this agent when you need to review recently written GCP infrastructure code, cloud architecture, or application code for common frustrations and anti-patterns that lead to over-engineering, unnecessary complexity, or poor developer experience. This agent should be invoked after implementing GCP features or making cloud architectural decisions to ensure the solution remains simple, pragmatic, and aligned with actual project needs rather than theoretical cloud best practices. Examples: <example>Context: User has implemented a complex microservices architecture on GKE. user: 'I've set up a 12-service microservices architecture on GKE with service mesh and distributed tracing' assistant: 'Let me review this GKE implementation for any over-engineering or unnecessary complexity using the gcp-code-quality agent.' <commentary>The user implemented a complex microservices setup, so use gcp-code-quality to check if this complexity is justified for their actual needs.</commentary></example> <example>Context: User added multiple layers of caching and data processing. user: 'I added Redis, Memorystore, and BigQuery caching layers to optimize performance' assistant: 'I'll use the gcp-code-quality agent to review this caching implementation for any unnecessary complexity.' <commentary>Multiple caching layers suggest potential over-engineering, perfect case for gcp-code-quality to evaluate.</commentary></example>
-tools: gcloud, terraform, kubectl, docker, bq, gsutil
+tools: Bash, Read, Grep, Glob
 color: orange
 ---
 

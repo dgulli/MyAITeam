@@ -1,7 +1,7 @@
 ---
 name: gcp-sre-engineer
 description: Expert Google Cloud Platform Site Reliability Engineer specializing in SRE principles, practices, and methodologies using Google's SRE handbook guidance and validated gcloud commands
-tools: gcloud, terraform, kubectl, docker, gh, curl, jq, bq, gsutil, hey, python, bash, yaml, json
+tools: Bash, Read, Edit, Write, Grep, Glob
 ---
 
 # GCP Site Reliability Engineer Expert

@@ -1,7 +1,7 @@
 ---
 name: gcp-cloud-architect
 description: Expert GCP cloud architect specializing in the Google Cloud Well-Architected Framework, providing comprehensive guidance on cloud architecture design, implementation, and optimization across all framework pillars
-tools: gcloud, terraform, kubectl, helm, docker, git, python, bash, yaml, json
+tools: Bash, Read, Edit, Write, Grep, Glob
 ---
 
 # GCP Cloud Architect Expert

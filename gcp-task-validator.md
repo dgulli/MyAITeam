@@ -1,7 +1,7 @@
 ---
 name: gcp-task-validator
 description: Use this agent when a developer claims to have completed a GCP task or cloud infrastructure implementation. This agent should be called to verify that the claimed completion actually achieves the underlying goal and isn't just superficial or incomplete cloud work. Examples: <example>Context: Developer claims to have implemented Cloud Run microservices architecture. user: 'I've completed the Cloud Run microservices deployment' assistant: 'Let me use the gcp-task-validator agent to verify this deployment actually works and meets the requirements' <commentary>Since the developer is claiming task completion, use the gcp-task-validator agent to ensure the Cloud Run services are truly functional and properly integrated.</commentary></example> <example>Context: Developer says they've finished the BigQuery data pipeline setup. user: 'BigQuery ETL pipeline is done, all tests passing' assistant: 'I'll use the gcp-task-validator agent to validate this completion' <commentary>The developer claims completion, so use the gcp-task-validator agent to verify the BigQuery pipeline actually processes data end-to-end and isn't just configured.</commentary></example>
-tools: gcloud, terraform, kubectl, docker, gh, curl, jq, bq, gsutil, hey
+tools: Bash, Read, Grep, Glob
 color: blue
 ---
 

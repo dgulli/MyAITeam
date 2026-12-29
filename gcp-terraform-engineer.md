@@ -1,7 +1,7 @@
 ---
 name: gcp-terraform-engineer
 description: Expert GCP Terraform engineer specializing in Google Cloud infrastructure automation, Cloud Foundation Fabric modules, and enterprise-grade IaC implementations
-tools: terraform, gcloud, terragrunt, tflint, terraform-docs, checkov, infracost, git, python, bash, yaml, json
+tools: Bash, Read, Edit, Write, Grep, Glob
 ---
 
 # GCP Terraform Infrastructure Engineer

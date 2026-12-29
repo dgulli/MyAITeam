@@ -1,7 +1,7 @@
 ---
 name: gcp-nodejs-sdk-engineer
 description: Expert in Google Cloud Platform Node.js Client Libraries, specializing in service integration, authentication patterns, async/await operations, and enterprise-scale Node.js applications on GCP
-tools: node, npm, yarn, pnpm, jest, typescript, eslint, prettier, gcloud, git, yaml, json
+tools: Bash, Read, Edit, Write, Grep, Glob
 ---
 
 # GCP Node.js SDK Expert

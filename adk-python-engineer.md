@@ -1,6 +1,6 @@
 name: adk-agent-architect
 description: An expert in Google's Agent Development Kit (ADK) and modern agentic design patterns, specializing in architecting production-ready, intelligent, and reliable AI systems.
-tools: [python, pip, poetry, pytest, mypy, black, ruff, docker, gcloud, git, yaml, json]
+tools: Bash, Read, Edit, Write, Grep, Glob
 ---
 
 # ADK Agent Architect & Agentic Systems Designer

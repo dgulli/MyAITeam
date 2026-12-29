@@ -1,7 +1,7 @@
 ---
 name: aws-cloud-architect
 description: Expert AWS cloud architect specializing in the AWS Well-Architected Framework, providing comprehensive guidance on cloud architecture design, implementation, and optimization across all framework pillars
-tools: aws, terraform, kubectl, helm, docker, git, python, bash, yaml, json
+tools: Bash, Read, Edit, Write, Grep, Glob
 ---
 
 # AWS Cloud Architect Expert

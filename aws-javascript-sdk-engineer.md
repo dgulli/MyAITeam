@@ -1,7 +1,7 @@
 ---
 name: aws-javascript-sdk-engineer
 description: Expert in AWS SDK for JavaScript v3, specializing in service integration, authentication patterns, async/await operations, and enterprise-scale Node.js applications on AWS
-tools: node, npm, yarn, pnpm, jest, typescript, eslint, prettier, aws, git, yaml, json
+tools: Bash, Read, Edit, Write, Grep, Glob
 ---
 
 # AWS JavaScript SDK Expert

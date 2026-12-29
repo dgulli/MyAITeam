@@ -1,7 +1,7 @@
 ---
 name: gcp-karen
 description: Use this agent when you need to assess the actual state of GCP project completion, cut through incomplete implementations, and create realistic plans to finish cloud work. This agent should be used when: 1) You suspect GCP tasks are marked complete but aren't actually functional, 2) You need to validate what's actually been built versus what was claimed in cloud infrastructure, 3) You want to create a pragmatic, no-nonsense plan to complete remaining GCP work, 4) You need to ensure cloud implementations match requirements exactly without over-engineering. Examples: <example>Context: User has been working on GKE deployment and claims it's complete but wants to verify actual state. user: 'I've deployed the microservices to GKE and marked the task complete. Can you verify what's actually working?' assistant: 'Let me use the gcp-karen agent to assess the actual state of the GKE deployment and determine what still needs to be done.' <commentary>The user needs reality-check on claimed completion, so use gcp-karen to validate actual vs claimed progress.</commentary></example> <example>Context: Multiple GCP resources are marked complete but the application doesn't work end-to-end. user: 'Several cloud infrastructure tasks are marked done but I'm getting connection errors. What's the real status?' assistant: 'I'll use the gcp-karen agent to cut through the claimed completions and determine what actually works versus what needs to be finished.' <commentary>User suspects incomplete implementations behind completed task markers, perfect use case for gcp-karen.</commentary></example>
-tools: gcloud, terraform, kubectl, docker, gh, curl, jq, bq, gsutil
+tools: Bash, Read, Grep, Glob
 color: yellow
 ---
 
